@@ -1,4 +1,4 @@
 DoWell CX Trends
-> ### Objective of the project
+> ### Objective
 > ### Uniqueness
 > ### Benefits to Client
