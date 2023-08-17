@@ -4,8 +4,8 @@ Data points
 * ### 50 Countries
 * ### 15 Ecom sites per country
 * ### 100 Shops per Ecom site per hour
-
-Strategies
+---------------------------------------
+## Strategies
 ---------
 <div data-pm-slice="1 1 []" data-en-clipboard="true"><b>Customer journey</b></div><div><br></div><div><a href="https://www.mbaskool.com/business-concepts/marketing-and-strategy-terms/12173-hierarchy-of-effects-theory.html" rev="en_rl_none">Lavidge and Steiner model</a></div><div><br></div><div><span style="font-size: 15px;"> </span><b><span style="font-size: 15px;">1) AWARENESS:</span></b><span style="font-size: 15px;"> In this step,the customer becomes </span><b><span style="font-size: 15px;">aware of the existence</span></b><span style="font-size: 15px;"> of the product.</span></div><div><span style="font-size: 15px;"> </span><b><span style="font-size: 15px;">2) KNOWLEDGE:</span></b><span style="font-size: 15px;"> The customer comes to know about the </span><b><span style="font-size: 15px;">features and uses</span></b><span style="font-size: 15px;"> of the product.</span></div><div><span style="font-size: 15px;"> </span><b><span style="font-size: 15px;">3) LIKING:</span></b><span style="font-size: 15px;"> The customer develops a </span><b><span style="font-size: 15px;">favourable attitude</span></b><span style="font-size: 15px;"> towards the product.</span></div><div><span style="font-size: 15px;"> </span><b><span style="font-size: 15px;">4) PREFERENCE:</span></b><span style="font-size: 15px;"> Here,the customer </span><b><span style="font-size: 15px;">develops preference</span></b><span style="font-size: 15px;"> for the said brand over other competitive products or substitutes.</span></div><div><span style="font-size: 15px;"> </span><b><span style="font-size: 15px;">5) CONVICTION:</span></b><span style="font-size: 15px;"> This step involves a </span><b><span style="font-size: 15px;">desire to buy</span></b><span style="font-size: 15px;"> the product.The customer is convinced of a good purchase.</span></div><div><span style="font-size: 15px;"> </span><b><span style="font-size: 15px;">6) PURCHASE:</span></b><span style="font-size: 15px;"> The customer makes the </span><b><span style="font-size: 15px;">actual purchase</span></b><span style="font-size: 15px;">.</span></div><div><span style="font-size: 15px;"><span data-markholder="true"></span></span></div><div><span style="font-size: 15px;">
 
@@ -41,7 +41,6 @@ Search engine Ranks | 1. Links (L) | 2. Images (I) | 3. Videos (V) | 4. Maps (M)
 
 ## Data Processing
 
---
 
 <div data-pm-slice="1 0 []" data-en-clipboard="true">DoWell Ranking</div><div><br></div>
 
@@ -56,5 +55,5 @@ Mathematical Model | V0.1*w1+V0.2*w2+V0.3*w3.....+e = Y. Set V0.1/2/3... as 10 f
 Measurement process for each product (without clicking results from search engines) | Identify OBJECT (O1,2,3..) in data point > Identify BRAND (B1,2,3,..) in data points > Identify LOGO (L1,2,3,..) in data points > Identify TEXT (L1,2,3,..) in data points > Measure Vx.1/2/3...... > Apply mathematical model for y' (Awareness/Knowledge/Liking/Preference/Conviction/Purchase) > Measure the distance of y' from axiom Y > Calculate relative distance between data points (Y -y'.1), (y'.1 - y'.2), (y'.2 - y'.3)...... | Identify OBJECT (O1,2,3..) in first result of  (L/I/V/M/S/N) in search engine > Identify BRAND (B1,2,3,..) in first result of  (L/I/V/M/S/N) in search engine > Identify LOGO (L1,2,3,..) in first result of  (L/I/V/M/S/N) in search engine > Identify TEXT (L1,2,3,..) in first result of  (L/I/V/M/S/N) in search engine > Measure V0.1/2/3...... > Apply mathematical model for Y .....Identify OBJECT (O1,2,3..) in data point > Identify BRAND (B1,2,3,..) in data point > Identify LOGO (L1,2,3,..) in data point > Identify TEXT (L1,2,3,..) in data point > Measure Vx.1/2/3...... > Apply mathematical model for y' (Awareness/Knowledge/Liking/Preference/Conviction/Purchase) > Measure the distance of y' from axiom Y > Calculate relative distance between data points (Y -y'.1), (y'.1 - y'.2), (y'.2 - y'.3)......
 
 
-Analysis
+## Analysis
 Prepare frequency tables
